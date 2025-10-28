@@ -1,0 +1,30 @@
+// sass/_header.scss
+@use 'variables';
+
+header {
+    background-color: variables.$cor-fundo-header;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+header .container { // Note: aninhamento SASS poderia ser usado aqui, mas vamos manter simples por enquanto
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: variables.$espacamento-medio 0;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu li {
+    font-weight: variables.$peso-fonte-negrito;
+    margin-left: variables.$espacamento-grande;
+}
+
+.menu li a {
+    color: variables.$cor-texto-claro;
+    text-decoration: none;
+}

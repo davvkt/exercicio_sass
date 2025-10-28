@@ -1,0 +1,8 @@
+// sass/_layout.scss
+@use 'variables';
+
+.container {
+    max-width: variables.$largura-maxima-container;
+    width: 100%;
+    margin: 0 auto;
+}

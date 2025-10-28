@@ -1,0 +1,17 @@
+// sass/_base.scss
+@use 'variables'; // Precisa importar variáveis em cada partial que as usa
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: variables.$fonte-principal;
+}
+
+body {
+    background-color: variables.$cor-fundo-body;
+}
+
+li {
+    list-style: none;
+}

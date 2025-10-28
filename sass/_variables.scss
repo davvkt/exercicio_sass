@@ -1,0 +1,33 @@
+// sass/_variables.scss
+
+// Cores Principais
+$cor-fundo-body: #f5f6fa;
+$cor-fundo-header: #182C61;
+$cor-texto-claro: #fff;
+$cor-botao: #44bd32;
+$cor-botao-hover: #4cd137;
+// (Você pode adicionar mais cores se encontrar, como cor-texto-escuro: #000;)
+
+// Fontes
+$fonte-principal: Roboto, sans-serif;
+
+// Espaçamentos
+$espacamento-minimo: 8px;
+$espacamento-medio: 16px;
+$espacamento-grande: 24px;
+$espacamento-xl: 32px;
+$espacamento-xxl: 40px;
+$espacamento-secao: 56px;
+
+// Layout & Grid
+$largura-maxima-container: 1024px;
+$gap-coluna-desktop: 1%;
+$gap-linha-desktop: 4%;
+$gap-coluna-tablet: 3%;
+
+// Bordas
+$raio-borda-padrao: 8px;
+$raio-borda-imagem: 16px;
+
+// Font Weight
+$peso-fonte-negrito: bold;

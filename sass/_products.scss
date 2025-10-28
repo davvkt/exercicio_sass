@@ -1,0 +1,64 @@
+// sass/_products.scss
+@use 'variables';
+
+section {
+    padding: variables.$espacamento-secao 0;
+}
+
+.products {
+    margin-top: variables.$espacamento-xxl;
+    display: grid;
+    grid-template-columns: repeat(3, 32.66%); 
+    column-gap: variables.$gap-coluna-desktop;
+    row-gap: variables.$gap-linha-desktop;
+    width: 100%;
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: variables.$raio-borda-imagem;
+}
+
+// Classe separada para o H4 dentro do item, se necessário
+// .product-item h4 { ... } 
+
+// Classe separada para o P dentro do item, se necessário
+// .product-item p { ... }
+
+.product-button {
+    display: block;
+    background-color: variables.$cor-botao;
+    color: variables.$cor-texto-claro;
+    text-align: center;
+    padding: variables.$espacamento-minimo 0;
+    border-radius: variables.$raio-borda-padrao;
+    margin-top: variables.$espacamento-minimo;
+    text-decoration: none;
+}
+
+.product-button:hover {
+    background-color: variables.$cor-botao-hover;
+}
+
+// Media Queries
+@media screen and (max-width: 1023px) {
+    // A regra do container é geral, poderia ir para _layout.scss ou ficar aqui se afetar só produtos
+    .container { // Idealmente, esta regra específica deveria estar em _layout.scss dentro da media query
+        max-width: 80%; 
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 48.5%); 
+        column-gap: variables.$gap-coluna-tablet;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .products {
+        display: block;
+    }
+
+    .product-item  {
+        margin-bottom: variables.$espacamento-xl;
+    }
+}
